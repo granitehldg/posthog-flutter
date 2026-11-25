@@ -6,7 +6,9 @@ import 'models/survey_callbacks.dart';
 /// Builds a custom survey UI in place of the default bottom sheet, or returns
 /// `null` to show the default UI for this survey.
 ///
-/// The widget is shown in the same modal bottom sheet the default UI uses.
+/// Called once per survey shown, before the sheet opens, with the navigator's
+/// context. The widget is shown in the same modal bottom sheet the default UI
+/// uses.
 /// Display conditions, branching, partial responses, seen state and survey
 /// events are still handled by the SDK through [PostHogSurveyController].
 typedef PostHogSurveyBuilder = Widget? Function(

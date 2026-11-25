@@ -141,7 +141,36 @@ class SurveyService {
     _currentSurvey = survey;
     final programmaticDismissal = Completer<void>();
     _programmaticDismissal = programmaticDismissal;
+    Route<dynamic>? sheetRoute;
+    void handleClosed(PostHogDisplaySurvey survey) {
+      if (_programmaticDismissal != programmaticDismissal) {
+        return;
+      }
+      _isDismissingSurvey = true;
+      _currentSurveyRoute = null;
+      onClosed(survey);
+    }
+
     try {
+      // Built once per survey: the sheet's builder reruns on rebuilds (e.g.
+      // keyboard), which would recreate the controller and re-ask the builder.
+      final customSurvey = _buildCustomSurvey(
+        context,
+        survey,
+        onShown,
+        onResponse,
+        onClose: () {
+          handleClosed(survey);
+          final route = sheetRoute;
+          if (route == null || !route.isActive) return;
+          // Close only the survey, even if another route is above it.
+          if (route.isCurrent) {
+            route.navigator?.pop();
+          } else {
+            route.navigator?.removeRoute(route);
+          }
+        },
+      );
       final modalDismissal = showModalBottomSheet<void>(
         context: context,
         useRootNavigator: true,
@@ -149,6 +178,7 @@ class SurveyService {
         isDismissible: false,
         builder: (context) {
           final route = ModalRoute.of(context);
+          sheetRoute = route;
           if (_programmaticDismissal == programmaticDismissal &&
               !_isDismissingSurvey) {
             _currentSurveyRoute = route;
@@ -161,15 +191,14 @@ class SurveyService {
               });
             }
           }
-          return _buildSurveyWidget(context, survey, onShown, onResponse,
-              (survey) {
-            if (_programmaticDismissal != programmaticDismissal) {
-              return;
-            }
-            _isDismissingSurvey = true;
-            _currentSurveyRoute = null;
-            onClosed(survey);
-          });
+          return customSurvey ??
+              SurveyBottomSheet(
+                survey: survey,
+                onShown: onShown,
+                onResponse: onResponse,
+                onClosed: handleClosed,
+                appearance: SurveyAppearance.fromPostHog(survey.appearance),
+              );
         },
       );
       // removeRoute did not complete a route's future before Flutter 3.32.
@@ -188,35 +217,24 @@ class SurveyService {
     }
   }
 
-  /// Builds the survey widget
-  Widget _buildSurveyWidget(
+  /// Returns the [surveyBuilder] widget for [survey], or `null` to use the
+  /// default UI.
+  Widget? _buildCustomSurvey(
     BuildContext context,
     PostHogDisplaySurvey survey,
     OnSurveyShown onShown,
-    OnSurveyResponse onResponse,
-    OnSurveyClosed onClosed,
-  ) {
+    OnSurveyResponse onResponse, {
+    required void Function() onClose,
+  }) {
     final builder = surveyBuilder;
-    if (builder != null) {
-      final controller = PostHogSurveyController(
-        survey: survey,
-        onShown: onShown,
-        onResponse: onResponse,
-        onClose: () {
-          onClosed(survey);
-          Navigator.of(context).pop();
-        },
-      );
-      final custom = builder(context, controller);
-      if (custom != null) return custom;
-    }
-    return SurveyBottomSheet(
+    if (builder == null) return null;
+    final controller = PostHogSurveyController(
       survey: survey,
       onShown: onShown,
       onResponse: onResponse,
-      onClosed: onClosed,
-      appearance: SurveyAppearance.fromPostHog(survey.appearance),
+      onClose: onClose,
     );
+    return builder(context, controller);
   }
 
   void _dismissSurveyRoute(
