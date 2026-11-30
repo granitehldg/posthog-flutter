@@ -127,6 +127,127 @@ void main() {
     expect(find.byType(_CustomSurvey), findsNothing);
     expect(find.text('Home'), findsOneWidget);
   });
+
+  testWidgets('shows the default sheet when the builder returns null', (
+    tester,
+  ) async {
+    SurveyService().surveyBuilder = (context, controller) => null;
+    await pumpApp(tester);
+
+    final showing = SurveyService().showSurvey(
+      survey,
+      (_) {},
+      (_, __, ___) async => null,
+      (_) {},
+    );
+    await tester.pumpAndSettle();
+
+    expect(find.byType(SurveyBottomSheet), findsOneWidget);
+
+    SurveyService().hideSurvey();
+    await tester.pumpAndSettle();
+    await showing;
+  });
+
+  testWidgets('shows the default sheet when the builder throws', (
+    tester,
+  ) async {
+    SurveyService().surveyBuilder =
+        (context, controller) => throw StateError('builder failed');
+    await pumpApp(tester);
+
+    final showing = SurveyService().showSurvey(
+      survey,
+      (_) {},
+      (_, __, ___) async => null,
+      (_) {},
+    );
+    await tester.pumpAndSettle();
+
+    expect(find.byType(SurveyBottomSheet), findsOneWidget);
+
+    SurveyService().hideSurvey();
+    await tester.pumpAndSettle();
+    await showing;
+  });
+
+  testWidgets('reports a dismissal when the sheet is popped without close', (
+    tester,
+  ) async {
+    SurveyService().surveyBuilder =
+        (context, controller) => const _CustomSurvey();
+    final closed = <String>[];
+    await pumpApp(tester);
+
+    final showing = SurveyService().showSurvey(
+      survey,
+      (_) {},
+      (_, __, ___) async => null,
+      (s) => closed.add(s.id),
+    );
+    await tester.pumpAndSettle();
+
+    // What a swipe or the back button does.
+    tester.state<NavigatorState>(find.byType(Navigator)).pop();
+    await tester.pumpAndSettle();
+    await showing;
+
+    expect(closed, ['custom']);
+    expect(find.byType(_CustomSurvey), findsNothing);
+  });
+
+  testWidgets('reports the close once when close is called', (tester) async {
+    late PostHogSurveyController controller;
+    SurveyService().surveyBuilder = (context, c) {
+      controller = c;
+      return const _CustomSurvey();
+    };
+    final closed = <String>[];
+    await pumpApp(tester);
+
+    final showing = SurveyService().showSurvey(
+      survey,
+      (_) {},
+      (_, __, ___) async => null,
+      (s) => closed.add(s.id),
+    );
+    await tester.pumpAndSettle();
+
+    controller.close();
+    controller.close();
+    await tester.pumpAndSettle();
+    await showing;
+
+    expect(closed, ['custom']);
+  });
+
+  testWidgets('submit does nothing after close', (tester) async {
+    late PostHogSurveyController controller;
+    SurveyService().surveyBuilder = (context, c) {
+      controller = c;
+      return const _CustomSurvey();
+    };
+    var responses = 0;
+    await pumpApp(tester);
+
+    final showing = SurveyService().showSurvey(
+      survey,
+      (_) {},
+      (_, __, ___) async {
+        responses++;
+        return null;
+      },
+      (_) {},
+    );
+    await tester.pumpAndSettle();
+
+    controller.close();
+    await tester.pumpAndSettle();
+    await showing;
+
+    expect(await controller.submit(0, 'late answer'), isNull);
+    expect(responses, 0);
+  });
 }
 
 class _CustomSurvey extends StatelessWidget {

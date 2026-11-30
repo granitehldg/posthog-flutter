@@ -11,6 +11,11 @@ import 'models/survey_callbacks.dart';
 /// uses.
 /// Display conditions, branching, partial responses, seen state and survey
 /// events are still handled by the SDK through [PostHogSurveyController].
+///
+/// If the builder throws, the default UI is shown. If the user closes the
+/// sheet by swiping it away or with the back button, the SDK reports the
+/// dismissal for you, so [PostHogSurveyController.close] is only needed for
+/// your own close controls.
 typedef PostHogSurveyBuilder = Widget? Function(
   BuildContext context,
   PostHogSurveyController controller,
@@ -18,7 +23,8 @@ typedef PostHogSurveyBuilder = Widget? Function(
 
 /// Connects a custom survey UI to the SDK.
 ///
-/// Call [markShown] once the survey is visible, [submit] for each answered
+/// Call [markShown] once the survey is visible, or the SDK never records
+/// `survey shown` or marks the survey as seen. Call [submit] for each answered
 /// question, and [close] when the user closes the survey.
 class PostHogSurveyController {
   PostHogSurveyController({
@@ -48,7 +54,8 @@ class PostHogSurveyController {
   }
 
   /// Submits the answer for the question at [questionIndex] and returns the
-  /// question to show next, or `null` if the survey is no longer active.
+  /// question to show next, or `null` if the survey is no longer active, such
+  /// as after [close].
   ///
   /// [response] is an `int?` for rating questions, a `List<String>?` for
   /// single and multiple choice questions (one entry for single choice),
@@ -57,8 +64,10 @@ class PostHogSurveyController {
   Future<PostHogSurveyNextQuestion?> submit(
     int questionIndex,
     Object? response,
-  ) =>
-      _onResponse(survey, questionIndex, response);
+  ) {
+    if (_closed) return Future.value();
+    return _onResponse(survey, questionIndex, response);
+  }
 
   /// Closes the survey. Closing before the last question records a dismissal.
   void close() {

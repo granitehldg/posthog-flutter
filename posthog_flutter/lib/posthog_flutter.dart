@@ -20,7 +20,8 @@ export 'src/surveys/models/posthog_display_survey_question.dart';
 export 'src/surveys/models/posthog_display_survey_rating_type.dart';
 export 'src/surveys/models/posthog_display_survey_text_content_type.dart';
 export 'src/surveys/models/posthog_survey_question_type.dart';
-export 'src/surveys/models/survey_callbacks.dart' show PostHogSurveyNextQuestion;
+export 'src/surveys/models/survey_callbacks.dart'
+    show PostHogSurveyNextQuestion;
 export 'src/surveys/survey_builder.dart';
 export 'src/posthog_widget.dart' hide PostHogWidgetState;
 export 'src/replay/mask/posthog_mask_widget.dart' hide PostHogMaskWidgetState;

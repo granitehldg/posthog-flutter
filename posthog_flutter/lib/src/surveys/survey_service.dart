@@ -203,6 +203,9 @@ class SurveyService {
       );
       // removeRoute did not complete a route's future before Flutter 3.32.
       await Future.any([modalDismissal, programmaticDismissal.future]);
+      // A swipe or the back button pops a custom sheet without calling
+      // controller.close(), which would leave the survey open in native.
+      if (customSurvey != null && !_isDismissingSurvey) handleClosed(survey);
     } catch (e) {
       printIfDebug('[PostHog] Error showing survey: $e');
     } finally {
@@ -234,7 +237,13 @@ class SurveyService {
       onResponse: onResponse,
       onClose: onClose,
     );
-    return builder(context, controller);
+    try {
+      return builder(context, controller);
+    } catch (e) {
+      // A throwing builder must not leave the survey open in native with no UI.
+      printIfDebug('[PostHog] surveyBuilder threw, using the default UI: $e');
+      return null;
+    }
   }
 
   void _dismissSurveyRoute(
