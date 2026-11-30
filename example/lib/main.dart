@@ -11,6 +11,7 @@ import 'masking_tests_screen.dart';
 import 'text_mask_policy_screen.dart';
 import 'platform_view_spill_screen.dart';
 import 'platform_views_screen.dart';
+import 'survey_builder_screen.dart';
 import 'survey_nested_navigator_screen.dart';
 
 const kMaskAllPlatformViews = true;
@@ -45,6 +46,7 @@ Future<void> main() async {
   config.captureApplicationLifecycleEvents = false;
   config.host = 'https://us.i.posthog.com';
   config.surveys = false;
+  config.surveyBuilder = exampleSurveyBuilder;
   config.sessionReplay = true;
   config.sessionReplayConfig.maskAllTexts = false;
   config.sessionReplayConfig.maskAllImages = false;
@@ -175,6 +177,23 @@ class InitialScreenState extends State<InitialScreen> {
                     );
                   },
                   child: const Text('Nested Navigator Survey'),
+                ),
+                const SizedBox(height: 8),
+                ElevatedButton(
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: Colors.indigo,
+                    foregroundColor: Colors.white,
+                  ),
+                  onPressed: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (_) => const SurveyBuilderScreen(),
+                        settings: const RouteSettings(name: 'survey_builder'),
+                      ),
+                    );
+                  },
+                  child: const Text('Survey Builder'),
                 ),
                 const SizedBox(height: 8),
                 ElevatedButton(
