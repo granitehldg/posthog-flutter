@@ -7,6 +7,7 @@ import '../posthog_observer.dart';
 import 'models/posthog_display_survey.dart';
 import 'models/survey_callbacks.dart';
 import 'models/survey_appearance.dart';
+import 'survey_builder.dart';
 import 'widgets/survey_bottom_sheet.dart';
 
 /// How long to wait before showing a survey.
@@ -43,6 +44,9 @@ class SurveyService {
   Completer<bool>? _pendingShow;
   Timer? _popupDelayTimer;
   PostHogDisplaySurvey? _delayedSurvey;
+
+  /// Custom survey UI set from [PostHogConfig.surveyBuilder].
+  PostHogSurveyBuilder? surveyBuilder;
 
   /// Shows a survey using the PosthogObserver context
   Future<void> showSurvey(
@@ -137,7 +141,36 @@ class SurveyService {
     _currentSurvey = survey;
     final programmaticDismissal = Completer<void>();
     _programmaticDismissal = programmaticDismissal;
+    Route<dynamic>? sheetRoute;
+    void handleClosed(PostHogDisplaySurvey survey) {
+      if (_programmaticDismissal != programmaticDismissal) {
+        return;
+      }
+      _isDismissingSurvey = true;
+      _currentSurveyRoute = null;
+      onClosed(survey);
+    }
+
     try {
+      // Built once per survey: the sheet's builder reruns on rebuilds (e.g.
+      // keyboard), which would recreate the controller and re-ask the builder.
+      final customSurvey = _buildCustomSurvey(
+        context,
+        survey,
+        onShown,
+        onResponse,
+        onClose: () {
+          handleClosed(survey);
+          final route = sheetRoute;
+          if (route == null || !route.isActive) return;
+          // Close only the survey, even if another route is above it.
+          if (route.isCurrent) {
+            route.navigator?.pop();
+          } else {
+            route.navigator?.removeRoute(route);
+          }
+        },
+      );
       final modalDismissal = showModalBottomSheet<void>(
         context: context,
         useRootNavigator: true,
@@ -145,6 +178,7 @@ class SurveyService {
         isDismissible: false,
         builder: (context) {
           final route = ModalRoute.of(context);
+          sheetRoute = route;
           if (_programmaticDismissal == programmaticDismissal &&
               !_isDismissingSurvey) {
             _currentSurveyRoute = route;
@@ -157,18 +191,21 @@ class SurveyService {
               });
             }
           }
-          return _buildSurveyWidget(survey, onShown, onResponse, (survey) {
-            if (_programmaticDismissal != programmaticDismissal) {
-              return;
-            }
-            _isDismissingSurvey = true;
-            _currentSurveyRoute = null;
-            onClosed(survey);
-          });
+          return customSurvey ??
+              SurveyBottomSheet(
+                survey: survey,
+                onShown: onShown,
+                onResponse: onResponse,
+                onClosed: handleClosed,
+                appearance: SurveyAppearance.fromPostHog(survey.appearance),
+              );
         },
       );
       // removeRoute did not complete a route's future before Flutter 3.32.
       await Future.any([modalDismissal, programmaticDismissal.future]);
+      // A swipe or the back button pops a custom sheet without calling
+      // controller.close(), which would leave the survey open in native.
+      if (customSurvey != null && !_isDismissingSurvey) handleClosed(survey);
     } catch (e) {
       printIfDebug('[PostHog] Error showing survey: $e');
     } finally {
@@ -183,20 +220,30 @@ class SurveyService {
     }
   }
 
-  /// Builds the survey widget
-  Widget _buildSurveyWidget(
+  /// Returns the [surveyBuilder] widget for [survey], or `null` to use the
+  /// default UI.
+  Widget? _buildCustomSurvey(
+    BuildContext context,
     PostHogDisplaySurvey survey,
     OnSurveyShown onShown,
-    OnSurveyResponse onResponse,
-    OnSurveyClosed onClosed,
-  ) {
-    return SurveyBottomSheet(
+    OnSurveyResponse onResponse, {
+    required void Function() onClose,
+  }) {
+    final builder = surveyBuilder;
+    if (builder == null) return null;
+    final controller = PostHogSurveyController(
       survey: survey,
       onShown: onShown,
       onResponse: onResponse,
-      onClosed: onClosed,
-      appearance: SurveyAppearance.fromPostHog(survey.appearance),
+      onClose: onClose,
     );
+    try {
+      return builder(context, controller);
+    } catch (e) {
+      // A throwing builder must not leave the survey open in native with no UI.
+      printIfDebug('[PostHog] surveyBuilder threw, using the default UI: $e');
+      return null;
+    }
   }
 
   void _dismissSurveyRoute(

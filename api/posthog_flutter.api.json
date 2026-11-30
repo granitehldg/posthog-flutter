@@ -3029,6 +3029,17 @@
                         "isReadable": true,
                         "isStatic": false,
                         "isWriteable": true,
+                        "name": "surveyBuilder",
+                        "relativePath": "lib/src/posthog_config.dart",
+                        "typeName": "Widget? Function(BuildContext, PostHogSurveyController)?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": true,
                         "name": "capturePushNotificationSubscriptions",
                         "relativePath": "lib/src/posthog_config.dart",
                         "typeName": "bool"
@@ -6925,6 +6936,2263 @@
                 "relativePath": "lib/src/error_tracking/posthog_isolate_extension.dart",
                 "superTypeNames": [],
                 "typeParameterNames": []
+            },
+            {
+                "entryPoints": [
+                    "posthog_flutter.dart"
+                ],
+                "executableDeclarations": [
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isStatic": false,
+                        "name": "new",
+                        "parameters": [
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "id",
+                                "relativePath": "lib/src/surveys/models/posthog_display_choice_question.dart",
+                                "typeName": "String"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "question",
+                                "relativePath": "lib/src/surveys/models/posthog_display_choice_question.dart",
+                                "typeName": "String"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "choices",
+                                "relativePath": "lib/src/surveys/models/posthog_display_choice_question.dart",
+                                "typeName": "List<String>"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "isMultipleChoice",
+                                "relativePath": "lib/src/surveys/models/posthog_display_choice_question.dart",
+                                "typeName": "bool"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "hasOpenChoice",
+                                "relativePath": "lib/src/surveys/models/posthog_display_choice_question.dart",
+                                "typeName": "bool"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "shuffleOptions",
+                                "relativePath": "lib/src/surveys/models/posthog_display_choice_question.dart",
+                                "typeName": "bool"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "skipSubmitButton",
+                                "relativePath": "lib/src/surveys/models/posthog_display_choice_question.dart",
+                                "typeName": "bool"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "description",
+                                "relativePath": "lib/src/surveys/models/posthog_display_choice_question.dart",
+                                "typeName": "String?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "descriptionContentType",
+                                "relativePath": "lib/src/surveys/models/posthog_display_choice_question.dart",
+                                "typeName": "PostHogDisplaySurveyTextContentType"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "optional",
+                                "relativePath": "lib/src/surveys/models/posthog_display_choice_question.dart",
+                                "typeName": "bool"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "buttonText",
+                                "relativePath": "lib/src/surveys/models/posthog_display_choice_question.dart",
+                                "typeName": "String?"
+                            }
+                        ],
+                        "relativePath": "lib/src/surveys/models/posthog_display_choice_question.dart",
+                        "returnTypeName": "PostHogDisplayChoiceQuestion",
+                        "type": "constructor",
+                        "typeParameterNames": []
+                    }
+                ],
+                "fieldDeclarations": [
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "skipSubmitButton",
+                        "relativePath": "lib/src/surveys/models/posthog_display_choice_question.dart",
+                        "typeName": "bool"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "choices",
+                        "relativePath": "lib/src/surveys/models/posthog_display_choice_question.dart",
+                        "typeName": "List<String>"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "isMultipleChoice",
+                        "relativePath": "lib/src/surveys/models/posthog_display_choice_question.dart",
+                        "typeName": "bool"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "hasOpenChoice",
+                        "relativePath": "lib/src/surveys/models/posthog_display_choice_question.dart",
+                        "typeName": "bool"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "shuffleOptions",
+                        "relativePath": "lib/src/surveys/models/posthog_display_choice_question.dart",
+                        "typeName": "bool"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "id",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "String"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "type",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "PostHogSurveyQuestionType"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "question",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "String"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "description",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "String?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "descriptionContentType",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "PostHogDisplaySurveyTextContentType"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "optional",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "bool"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "buttonText",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "String?"
+                    }
+                ],
+                "isDeprecated": false,
+                "isExperimental": false,
+                "isRequired": false,
+                "isSealed": false,
+                "name": "PostHogDisplayChoiceQuestion",
+                "relativePath": "lib/src/surveys/models/posthog_display_choice_question.dart",
+                "superTypeNames": [
+                    "PostHogDisplaySurveyQuestion",
+                    "Object"
+                ],
+                "typeParameterNames": []
+            },
+            {
+                "entryPoints": [
+                    "posthog_flutter.dart"
+                ],
+                "executableDeclarations": [
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isStatic": false,
+                        "name": "new",
+                        "parameters": [
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "id",
+                                "relativePath": "lib/src/surveys/models/posthog_display_link_question.dart",
+                                "typeName": "String"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "question",
+                                "relativePath": "lib/src/surveys/models/posthog_display_link_question.dart",
+                                "typeName": "String"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "link",
+                                "relativePath": "lib/src/surveys/models/posthog_display_link_question.dart",
+                                "typeName": "String"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "description",
+                                "relativePath": "lib/src/surveys/models/posthog_display_link_question.dart",
+                                "typeName": "String?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "descriptionContentType",
+                                "relativePath": "lib/src/surveys/models/posthog_display_link_question.dart",
+                                "typeName": "PostHogDisplaySurveyTextContentType"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "optional",
+                                "relativePath": "lib/src/surveys/models/posthog_display_link_question.dart",
+                                "typeName": "bool"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "buttonText",
+                                "relativePath": "lib/src/surveys/models/posthog_display_link_question.dart",
+                                "typeName": "String?"
+                            }
+                        ],
+                        "relativePath": "lib/src/surveys/models/posthog_display_link_question.dart",
+                        "returnTypeName": "PostHogDisplayLinkQuestion",
+                        "type": "constructor",
+                        "typeParameterNames": []
+                    }
+                ],
+                "fieldDeclarations": [
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "link",
+                        "relativePath": "lib/src/surveys/models/posthog_display_link_question.dart",
+                        "typeName": "String"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "id",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "String"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "type",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "PostHogSurveyQuestionType"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "question",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "String"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "description",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "String?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "descriptionContentType",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "PostHogDisplaySurveyTextContentType"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "optional",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "bool"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "buttonText",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "String?"
+                    }
+                ],
+                "isDeprecated": false,
+                "isExperimental": false,
+                "isRequired": false,
+                "isSealed": false,
+                "name": "PostHogDisplayLinkQuestion",
+                "relativePath": "lib/src/surveys/models/posthog_display_link_question.dart",
+                "superTypeNames": [
+                    "PostHogDisplaySurveyQuestion",
+                    "Object"
+                ],
+                "typeParameterNames": []
+            },
+            {
+                "entryPoints": [
+                    "posthog_flutter.dart"
+                ],
+                "executableDeclarations": [
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isStatic": false,
+                        "name": "new",
+                        "parameters": [
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "id",
+                                "relativePath": "lib/src/surveys/models/posthog_display_open_question.dart",
+                                "typeName": "String"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "question",
+                                "relativePath": "lib/src/surveys/models/posthog_display_open_question.dart",
+                                "typeName": "String"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "description",
+                                "relativePath": "lib/src/surveys/models/posthog_display_open_question.dart",
+                                "typeName": "String?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "descriptionContentType",
+                                "relativePath": "lib/src/surveys/models/posthog_display_open_question.dart",
+                                "typeName": "PostHogDisplaySurveyTextContentType"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "optional",
+                                "relativePath": "lib/src/surveys/models/posthog_display_open_question.dart",
+                                "typeName": "bool"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "buttonText",
+                                "relativePath": "lib/src/surveys/models/posthog_display_open_question.dart",
+                                "typeName": "String?"
+                            }
+                        ],
+                        "relativePath": "lib/src/surveys/models/posthog_display_open_question.dart",
+                        "returnTypeName": "PostHogDisplayOpenQuestion",
+                        "type": "constructor",
+                        "typeParameterNames": []
+                    }
+                ],
+                "fieldDeclarations": [
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "id",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "String"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "type",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "PostHogSurveyQuestionType"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "question",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "String"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "description",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "String?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "descriptionContentType",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "PostHogDisplaySurveyTextContentType"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "optional",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "bool"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "buttonText",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "String?"
+                    }
+                ],
+                "isDeprecated": false,
+                "isExperimental": false,
+                "isRequired": false,
+                "isSealed": false,
+                "name": "PostHogDisplayOpenQuestion",
+                "relativePath": "lib/src/surveys/models/posthog_display_open_question.dart",
+                "superTypeNames": [
+                    "PostHogDisplaySurveyQuestion",
+                    "Object"
+                ],
+                "typeParameterNames": []
+            },
+            {
+                "entryPoints": [
+                    "posthog_flutter.dart"
+                ],
+                "executableDeclarations": [
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isStatic": false,
+                        "name": "new",
+                        "parameters": [
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "id",
+                                "relativePath": "lib/src/surveys/models/posthog_display_rating_question.dart",
+                                "typeName": "String"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "question",
+                                "relativePath": "lib/src/surveys/models/posthog_display_rating_question.dart",
+                                "typeName": "String"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "ratingType",
+                                "relativePath": "lib/src/surveys/models/posthog_display_rating_question.dart",
+                                "typeName": "PostHogDisplaySurveyRatingType"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "scaleLowerBound",
+                                "relativePath": "lib/src/surveys/models/posthog_display_rating_question.dart",
+                                "typeName": "int"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "scaleUpperBound",
+                                "relativePath": "lib/src/surveys/models/posthog_display_rating_question.dart",
+                                "typeName": "int"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "lowerBoundLabel",
+                                "relativePath": "lib/src/surveys/models/posthog_display_rating_question.dart",
+                                "typeName": "String"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "upperBoundLabel",
+                                "relativePath": "lib/src/surveys/models/posthog_display_rating_question.dart",
+                                "typeName": "String"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "skipSubmitButton",
+                                "relativePath": "lib/src/surveys/models/posthog_display_rating_question.dart",
+                                "typeName": "bool"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "description",
+                                "relativePath": "lib/src/surveys/models/posthog_display_rating_question.dart",
+                                "typeName": "String?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "descriptionContentType",
+                                "relativePath": "lib/src/surveys/models/posthog_display_rating_question.dart",
+                                "typeName": "PostHogDisplaySurveyTextContentType"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "optional",
+                                "relativePath": "lib/src/surveys/models/posthog_display_rating_question.dart",
+                                "typeName": "bool"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "buttonText",
+                                "relativePath": "lib/src/surveys/models/posthog_display_rating_question.dart",
+                                "typeName": "String?"
+                            }
+                        ],
+                        "relativePath": "lib/src/surveys/models/posthog_display_rating_question.dart",
+                        "returnTypeName": "PostHogDisplayRatingQuestion",
+                        "type": "constructor",
+                        "typeParameterNames": []
+                    }
+                ],
+                "fieldDeclarations": [
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "skipSubmitButton",
+                        "relativePath": "lib/src/surveys/models/posthog_display_rating_question.dart",
+                        "typeName": "bool"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "ratingType",
+                        "relativePath": "lib/src/surveys/models/posthog_display_rating_question.dart",
+                        "typeName": "PostHogDisplaySurveyRatingType"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "scaleLowerBound",
+                        "relativePath": "lib/src/surveys/models/posthog_display_rating_question.dart",
+                        "typeName": "int"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "scaleUpperBound",
+                        "relativePath": "lib/src/surveys/models/posthog_display_rating_question.dart",
+                        "typeName": "int"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "lowerBoundLabel",
+                        "relativePath": "lib/src/surveys/models/posthog_display_rating_question.dart",
+                        "typeName": "String"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "upperBoundLabel",
+                        "relativePath": "lib/src/surveys/models/posthog_display_rating_question.dart",
+                        "typeName": "String"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "id",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "String"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "type",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "PostHogSurveyQuestionType"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "question",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "String"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "description",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "String?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "descriptionContentType",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "PostHogDisplaySurveyTextContentType"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "optional",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "bool"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "buttonText",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "String?"
+                    }
+                ],
+                "isDeprecated": false,
+                "isExperimental": false,
+                "isRequired": false,
+                "isSealed": false,
+                "name": "PostHogDisplayRatingQuestion",
+                "relativePath": "lib/src/surveys/models/posthog_display_rating_question.dart",
+                "superTypeNames": [
+                    "PostHogDisplaySurveyQuestion",
+                    "Object"
+                ],
+                "typeParameterNames": []
+            },
+            {
+                "entryPoints": [
+                    "posthog_flutter.dart"
+                ],
+                "executableDeclarations": [
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isStatic": false,
+                        "name": "fromDict",
+                        "parameters": [
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": false,
+                                "isRequired": true,
+                                "name": "dict",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey.dart",
+                                "typeName": "Map<String, dynamic>"
+                            }
+                        ],
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey.dart",
+                        "returnTypeName": "PostHogDisplaySurvey",
+                        "type": "constructor",
+                        "typeParameterNames": []
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isStatic": false,
+                        "name": "new",
+                        "parameters": [
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "id",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey.dart",
+                                "typeName": "String"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "name",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey.dart",
+                                "typeName": "String"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "questions",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey.dart",
+                                "typeName": "List<PostHogDisplaySurveyQuestion>"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "initialQuestionIndex",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey.dart",
+                                "typeName": "int"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "presentationId",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey.dart",
+                                "typeName": "String?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "appearance",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey.dart",
+                                "typeName": "PostHogDisplaySurveyAppearance?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "startDate",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey.dart",
+                                "typeName": "DateTime?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "endDate",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey.dart",
+                                "typeName": "DateTime?"
+                            }
+                        ],
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey.dart",
+                        "returnTypeName": "PostHogDisplaySurvey",
+                        "type": "constructor",
+                        "typeParameterNames": []
+                    }
+                ],
+                "fieldDeclarations": [
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "id",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey.dart",
+                        "typeName": "String"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "name",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey.dart",
+                        "typeName": "String"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "initialQuestionIndex",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey.dart",
+                        "typeName": "int"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "presentationId",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey.dart",
+                        "typeName": "String?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "questions",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey.dart",
+                        "typeName": "List<PostHogDisplaySurveyQuestion>"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "appearance",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey.dart",
+                        "typeName": "PostHogDisplaySurveyAppearance?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "startDate",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey.dart",
+                        "typeName": "DateTime?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "endDate",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey.dart",
+                        "typeName": "DateTime?"
+                    }
+                ],
+                "isDeprecated": false,
+                "isExperimental": false,
+                "isRequired": false,
+                "isSealed": false,
+                "name": "PostHogDisplaySurvey",
+                "relativePath": "lib/src/surveys/models/posthog_display_survey.dart",
+                "superTypeNames": [
+                    "Object"
+                ],
+                "typeParameterNames": []
+            },
+            {
+                "entryPoints": [
+                    "posthog_flutter.dart"
+                ],
+                "executableDeclarations": [
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isStatic": false,
+                        "name": "new",
+                        "parameters": [
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "fontFamily",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                                "typeName": "String?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "backgroundColor",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                                "typeName": "String?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "borderColor",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                                "typeName": "String?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "submitButtonColor",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                                "typeName": "String?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "submitButtonText",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                                "typeName": "String?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "submitButtonTextColor",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                                "typeName": "String?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "textColor",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                                "typeName": "String?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "descriptionTextColor",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                                "typeName": "String?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "ratingButtonColor",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                                "typeName": "String?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "ratingButtonActiveColor",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                                "typeName": "String?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "inputBackground",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                                "typeName": "String?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "inputTextColor",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                                "typeName": "String?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "placeholder",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                                "typeName": "String?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "surveyPopupDelaySeconds",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                                "typeName": "double?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "displayThankYouMessage",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                                "typeName": "bool"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "thankYouMessageHeader",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                                "typeName": "String?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "thankYouMessageDescription",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                                "typeName": "String?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "thankYouMessageDescriptionContentType",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                                "typeName": "PostHogDisplaySurveyTextContentType?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "thankYouMessageCloseButtonText",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                                "typeName": "String?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "displayIntroScreen",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                                "typeName": "bool"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "introScreenHeader",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                                "typeName": "String?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "introScreenDescription",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                                "typeName": "String?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "introScreenDescriptionContentType",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                                "typeName": "PostHogDisplaySurveyTextContentType?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "introScreenButtonText",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                                "typeName": "String?"
+                            }
+                        ],
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                        "returnTypeName": "PostHogDisplaySurveyAppearance",
+                        "type": "constructor",
+                        "typeParameterNames": []
+                    }
+                ],
+                "fieldDeclarations": [
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "fontFamily",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                        "typeName": "String?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "backgroundColor",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                        "typeName": "String?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "borderColor",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                        "typeName": "String?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "submitButtonColor",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                        "typeName": "String?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "submitButtonText",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                        "typeName": "String?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "submitButtonTextColor",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                        "typeName": "String?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "textColor",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                        "typeName": "String?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "descriptionTextColor",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                        "typeName": "String?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "ratingButtonColor",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                        "typeName": "String?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "ratingButtonActiveColor",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                        "typeName": "String?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "inputBackground",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                        "typeName": "String?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "inputTextColor",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                        "typeName": "String?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "placeholder",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                        "typeName": "String?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "surveyPopupDelaySeconds",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                        "typeName": "double?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "displayThankYouMessage",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                        "typeName": "bool"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "thankYouMessageHeader",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                        "typeName": "String?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "thankYouMessageDescription",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                        "typeName": "String?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "thankYouMessageDescriptionContentType",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                        "typeName": "PostHogDisplaySurveyTextContentType?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "thankYouMessageCloseButtonText",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                        "typeName": "String?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "displayIntroScreen",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                        "typeName": "bool"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "introScreenHeader",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                        "typeName": "String?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "introScreenDescription",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                        "typeName": "String?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "introScreenDescriptionContentType",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                        "typeName": "PostHogDisplaySurveyTextContentType?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "introScreenButtonText",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                        "typeName": "String?"
+                    }
+                ],
+                "isDeprecated": false,
+                "isExperimental": false,
+                "isRequired": false,
+                "isSealed": false,
+                "name": "PostHogDisplaySurveyAppearance",
+                "relativePath": "lib/src/surveys/models/posthog_display_survey_appearance.dart",
+                "superTypeNames": [
+                    "Object"
+                ],
+                "typeParameterNames": []
+            },
+            {
+                "entryPoints": [
+                    "posthog_flutter.dart"
+                ],
+                "executableDeclarations": [
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isStatic": false,
+                        "name": "new",
+                        "parameters": [
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "id",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                                "typeName": "String"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "type",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                                "typeName": "PostHogSurveyQuestionType"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "question",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                                "typeName": "String"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "description",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                                "typeName": "String?"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "descriptionContentType",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                                "typeName": "PostHogDisplaySurveyTextContentType"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "optional",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                                "typeName": "bool"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": false,
+                                "name": "buttonText",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                                "typeName": "String?"
+                            }
+                        ],
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "returnTypeName": "PostHogDisplaySurveyQuestion",
+                        "type": "constructor",
+                        "typeParameterNames": []
+                    }
+                ],
+                "fieldDeclarations": [
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "id",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "String"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "type",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "PostHogSurveyQuestionType"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "question",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "String"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "description",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "String?"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "descriptionContentType",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "PostHogDisplaySurveyTextContentType"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "optional",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "bool"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "buttonText",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                        "typeName": "String?"
+                    }
+                ],
+                "isDeprecated": false,
+                "isExperimental": false,
+                "isRequired": false,
+                "isSealed": false,
+                "name": "PostHogDisplaySurveyQuestion",
+                "relativePath": "lib/src/surveys/models/posthog_display_survey_question.dart",
+                "superTypeNames": [
+                    "Object"
+                ],
+                "typeParameterNames": []
+            },
+            {
+                "entryPoints": [
+                    "posthog_flutter.dart"
+                ],
+                "executableDeclarations": [
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isStatic": true,
+                        "name": "fromInt",
+                        "parameters": [
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": false,
+                                "isRequired": true,
+                                "name": "type",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_rating_type.dart",
+                                "typeName": "int"
+                            }
+                        ],
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_rating_type.dart",
+                        "returnTypeName": "PostHogDisplaySurveyRatingType",
+                        "type": "method",
+                        "typeParameterNames": []
+                    }
+                ],
+                "fieldDeclarations": [
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": true,
+                        "isWriteable": false,
+                        "name": "number",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_rating_type.dart",
+                        "typeName": "PostHogDisplaySurveyRatingType"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": true,
+                        "isWriteable": false,
+                        "name": "emoji",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_rating_type.dart",
+                        "typeName": "PostHogDisplaySurveyRatingType"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": true,
+                        "isWriteable": false,
+                        "name": "values",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_rating_type.dart",
+                        "typeName": "List<PostHogDisplaySurveyRatingType>"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "value",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_rating_type.dart",
+                        "typeName": "int"
+                    }
+                ],
+                "isDeprecated": false,
+                "isExperimental": false,
+                "isRequired": false,
+                "isSealed": false,
+                "name": "PostHogDisplaySurveyRatingType",
+                "relativePath": "lib/src/surveys/models/posthog_display_survey_rating_type.dart",
+                "superTypeNames": [
+                    "Enum",
+                    "Object"
+                ],
+                "typeParameterNames": []
+            },
+            {
+                "entryPoints": [
+                    "posthog_flutter.dart"
+                ],
+                "executableDeclarations": [
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isStatic": true,
+                        "name": "fromInt",
+                        "parameters": [
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": false,
+                                "isRequired": true,
+                                "name": "value",
+                                "relativePath": "lib/src/surveys/models/posthog_display_survey_text_content_type.dart",
+                                "typeName": "int"
+                            }
+                        ],
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_text_content_type.dart",
+                        "returnTypeName": "PostHogDisplaySurveyTextContentType",
+                        "type": "method",
+                        "typeParameterNames": []
+                    }
+                ],
+                "fieldDeclarations": [
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": true,
+                        "isWriteable": false,
+                        "name": "html",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_text_content_type.dart",
+                        "typeName": "PostHogDisplaySurveyTextContentType"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": true,
+                        "isWriteable": false,
+                        "name": "text",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_text_content_type.dart",
+                        "typeName": "PostHogDisplaySurveyTextContentType"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": true,
+                        "isWriteable": false,
+                        "name": "values",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_text_content_type.dart",
+                        "typeName": "List<PostHogDisplaySurveyTextContentType>"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "value",
+                        "relativePath": "lib/src/surveys/models/posthog_display_survey_text_content_type.dart",
+                        "typeName": "int"
+                    }
+                ],
+                "isDeprecated": false,
+                "isExperimental": false,
+                "isRequired": false,
+                "isSealed": false,
+                "name": "PostHogDisplaySurveyTextContentType",
+                "relativePath": "lib/src/surveys/models/posthog_display_survey_text_content_type.dart",
+                "superTypeNames": [
+                    "Enum",
+                    "Object"
+                ],
+                "typeParameterNames": []
+            },
+            {
+                "entryPoints": [
+                    "posthog_flutter.dart"
+                ],
+                "executableDeclarations": [],
+                "fieldDeclarations": [
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": true,
+                        "isWriteable": false,
+                        "name": "openText",
+                        "relativePath": "lib/src/surveys/models/posthog_survey_question_type.dart",
+                        "typeName": "PostHogSurveyQuestionType"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": true,
+                        "isWriteable": false,
+                        "name": "multipleChoice",
+                        "relativePath": "lib/src/surveys/models/posthog_survey_question_type.dart",
+                        "typeName": "PostHogSurveyQuestionType"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": true,
+                        "isWriteable": false,
+                        "name": "singleChoice",
+                        "relativePath": "lib/src/surveys/models/posthog_survey_question_type.dart",
+                        "typeName": "PostHogSurveyQuestionType"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": true,
+                        "isWriteable": false,
+                        "name": "rating",
+                        "relativePath": "lib/src/surveys/models/posthog_survey_question_type.dart",
+                        "typeName": "PostHogSurveyQuestionType"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": true,
+                        "isWriteable": false,
+                        "name": "link",
+                        "relativePath": "lib/src/surveys/models/posthog_survey_question_type.dart",
+                        "typeName": "PostHogSurveyQuestionType"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": true,
+                        "isWriteable": false,
+                        "name": "values",
+                        "relativePath": "lib/src/surveys/models/posthog_survey_question_type.dart",
+                        "typeName": "List<PostHogSurveyQuestionType>"
+                    }
+                ],
+                "isDeprecated": false,
+                "isExperimental": false,
+                "isRequired": false,
+                "isSealed": false,
+                "name": "PostHogSurveyQuestionType",
+                "relativePath": "lib/src/surveys/models/posthog_survey_question_type.dart",
+                "superTypeNames": [
+                    "Enum",
+                    "Object"
+                ],
+                "typeParameterNames": []
+            },
+            {
+                "entryPoints": [
+                    "posthog_flutter.dart"
+                ],
+                "executableDeclarations": [
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isStatic": false,
+                        "name": "new",
+                        "parameters": [
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "questionIndex",
+                                "relativePath": "lib/src/surveys/models/survey_callbacks.dart",
+                                "typeName": "int"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "isSurveyCompleted",
+                                "relativePath": "lib/src/surveys/models/survey_callbacks.dart",
+                                "typeName": "bool"
+                            }
+                        ],
+                        "relativePath": "lib/src/surveys/models/survey_callbacks.dart",
+                        "returnTypeName": "PostHogSurveyNextQuestion",
+                        "type": "constructor",
+                        "typeParameterNames": []
+                    }
+                ],
+                "fieldDeclarations": [
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "questionIndex",
+                        "relativePath": "lib/src/surveys/models/survey_callbacks.dart",
+                        "typeName": "int"
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "isSurveyCompleted",
+                        "relativePath": "lib/src/surveys/models/survey_callbacks.dart",
+                        "typeName": "bool"
+                    }
+                ],
+                "isDeprecated": false,
+                "isExperimental": false,
+                "isRequired": false,
+                "isSealed": false,
+                "name": "PostHogSurveyNextQuestion",
+                "relativePath": "lib/src/surveys/models/survey_callbacks.dart",
+                "superTypeNames": [
+                    "Object"
+                ],
+                "typeParameterNames": []
+            },
+            {
+                "entryPoints": [
+                    "posthog_flutter.dart"
+                ],
+                "executableDeclarations": [
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isStatic": false,
+                        "name": "markShown",
+                        "parameters": [],
+                        "relativePath": "lib/src/surveys/survey_builder.dart",
+                        "returnTypeName": "void",
+                        "type": "method",
+                        "typeParameterNames": []
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isStatic": false,
+                        "name": "submit",
+                        "parameters": [
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": false,
+                                "isRequired": true,
+                                "name": "questionIndex",
+                                "relativePath": "lib/src/surveys/survey_builder.dart",
+                                "typeName": "int"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": false,
+                                "isRequired": true,
+                                "name": "response",
+                                "relativePath": "lib/src/surveys/survey_builder.dart",
+                                "typeName": "Object?"
+                            }
+                        ],
+                        "relativePath": "lib/src/surveys/survey_builder.dart",
+                        "returnTypeName": "Future<PostHogSurveyNextQuestion?>",
+                        "type": "method",
+                        "typeParameterNames": []
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isStatic": false,
+                        "name": "close",
+                        "parameters": [],
+                        "relativePath": "lib/src/surveys/survey_builder.dart",
+                        "returnTypeName": "void",
+                        "type": "method",
+                        "typeParameterNames": []
+                    },
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isStatic": false,
+                        "name": "new",
+                        "parameters": [
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "survey",
+                                "relativePath": "lib/src/surveys/survey_builder.dart",
+                                "typeName": "PostHogDisplaySurvey"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "onShown",
+                                "relativePath": "lib/src/surveys/survey_builder.dart",
+                                "typeName": "void Function(PostHogDisplaySurvey)"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "onResponse",
+                                "relativePath": "lib/src/surveys/survey_builder.dart",
+                                "typeName": "Future<PostHogSurveyNextQuestion?> Function(PostHogDisplaySurvey, int, Object?)"
+                            },
+                            {
+                                "isDeprecated": false,
+                                "isExperimental": false,
+                                "isNamed": true,
+                                "isRequired": true,
+                                "name": "onClose",
+                                "relativePath": "lib/src/surveys/survey_builder.dart",
+                                "typeName": "void Function()"
+                            }
+                        ],
+                        "relativePath": "lib/src/surveys/survey_builder.dart",
+                        "returnTypeName": "PostHogSurveyController",
+                        "type": "constructor",
+                        "typeParameterNames": []
+                    }
+                ],
+                "fieldDeclarations": [
+                    {
+                        "entryPoints": [],
+                        "isDeprecated": false,
+                        "isExperimental": false,
+                        "isReadable": true,
+                        "isStatic": false,
+                        "isWriteable": false,
+                        "name": "survey",
+                        "relativePath": "lib/src/surveys/survey_builder.dart",
+                        "typeName": "PostHogDisplaySurvey"
+                    }
+                ],
+                "isDeprecated": false,
+                "isExperimental": false,
+                "isRequired": false,
+                "isSealed": false,
+                "name": "PostHogSurveyController",
+                "relativePath": "lib/src/surveys/survey_builder.dart",
+                "superTypeNames": [
+                    "Object"
+                ],
+                "typeParameterNames": []
             }
         ],
         "iosPlatformConstraints": null,
@@ -7025,6 +9293,16 @@
                 "isExperimental": false,
                 "name": "PostHogTextMaskPolicy",
                 "relativePath": "lib/src/replay/mask/posthog_text_mask.dart"
+            },
+            {
+                "aliasedTypeName": "Widget? Function(BuildContext, PostHogSurveyController)",
+                "entryPoints": [
+                    "posthog_flutter.dart"
+                ],
+                "isDeprecated": false,
+                "isExperimental": false,
+                "name": "PostHogSurveyBuilder",
+                "relativePath": "lib/src/surveys/survey_builder.dart"
             }
         ]
     },
